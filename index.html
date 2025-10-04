@@ -1,0 +1,231 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Foodpanda — Clone (Demo)</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <div class="logo-mark">fp</div>
+        <div class="brand-text">Foodpanda<span class="dot">.</span></div>
+      </a>
+      <nav class="main-nav">
+        <a href="#">Offers</a>
+        <a href="#">How it works</a>
+        <a href="#">For Businesses</a>
+        <a href="#">Help</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn ghost">Sign in</button>
+        <button class="btn primary">Order now</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Hungry? Get food delivered fast.</h1>
+          <p class="lead">Explore restaurants, cuisines & offers near you — delivered to your door.</p>
+
+          <form class="search-bar" onsubmit="event.preventDefault(); alert('Search simulated in demo');">
+            <div class="search-input">
+              <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <input type="text" placeholder="Enter delivery address or restaurant" aria-label="search" />
+            </div>
+            <select aria-label="time">
+              <option>Deliver now</option>
+              <option>Schedule</option>
+            </select>
+            <button class="btn primary" type="submit">Search</button>
+          </form>
+
+          <div class="hero-features">
+            <div class="feature">Fast delivery</div>
+            <div class="feature">Live tracking</div>
+            <div class="feature">Top-rated restaurants</div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="phone-mock">
+            <div class="phone-screen">
+              <!-- sample restaurant card inside phone -->
+              <div class="card small">
+                <img src="images (16).jpeg" alt="sample food" />
+                <div class="card-body">
+                  <div class="card-title">Sunny's Pizza</div>
+                  <div class="meta">30-40 min • ★ 4.6</div>
+                </div>
+              </div>
+              <div class="card small pulse">
+                <img src="download (9).jpeg" alt="sample food" />
+                <div class="card-body">
+                  <div class="card-title">Noodle Street</div>
+                  <div class="meta">25-35 min • ★ 4.4</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- decorative blobs -->
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </section>
+
+    <section class="restaurants container" aria-label="restaurants">
+      <h2>Popular near you</h2>
+      <p class="small-muted">Restaurants people love — updated every day</p>
+
+      <div class="filters">
+        <div class="chips">
+          <button class="chip active">All</button>
+          <button class="chip">Pizza</button>
+          <button class="chip">Burgers</button>
+          <button class="chip">Sushi</button>
+          <button class="chip">Desserts</button>
+          <button class="chip">Healthy</button>
+        </div>
+        <div class="sort">
+          <select>
+            <option>Sort: Popular</option>
+            <option>Delivery time</option>
+            <option>Rating</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid">
+        <!-- repeat card -->
+        <article class="rest-card">
+          <img src="images (16).jpeg" alt="restaurant" />
+          <div class="rest-body">
+            <h3>Spice Villa</h3>
+            <p class="meta">Pakistani • 20-30 min • ★ 4.7</p>
+            <div class="tags">
+              <span>Free delivery</span>
+              <span>20% off</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="rest-card">
+          <img src="download (10).jpeg" alt="restaurant" />
+          <div class="rest-body">
+            <h3>Sizzle Burgers</h3>
+            <p class="meta">American • 15-25 min • ★ 4.5</p>
+            <div class="tags">
+              <span>Combo</span>
+              <span>Express</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="rest-card">
+          <img src="download (11).jpeg" alt="restaurant" />
+          <div class="rest-body">
+            <h3>Green Bowl</h3>
+            <p class="meta">Healthy • 30-40 min • ★ 4.8</p>
+            <div class="tags">
+              <span>Vegan</span>
+              <span>Popular</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="rest-card">
+          <img src="download (12).jpeg" alt="restaurant" />
+          <div class="rest-body">
+            <h3>Sushi Corner</h3>
+            <p class="meta">Japanese • 35-45 min • ★ 4.6</p>
+            <div class="tags">
+              <span>Premium</span>
+              <span>Reservation</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- more cards (duplicate for demo) -->
+        <article class="rest-card">
+          <img src="download (13).jpeg" alt="restaurant" />
+          <div class="rest-body">
+            <h3>Wrap Station</h3>
+            <p class="meta">Fast Food • 10-20 min • ★ 4.3</p>
+            <div class="tags">
+              <span>Deals</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="rest-card">
+          <img src="download (14).jpeg" alt="restaurant" />
+          <div class="rest-body">
+            <h3>Taco Fiesta</h3>
+            <p class="meta">Mexican • 20-30 min • ★ 4.2</p>
+            <div class="tags">
+              <span>Spicy</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <section class="cta container">
+      <div class="cta-box">
+        <h3>Get the app</h3>
+        <p class="small-muted">Order on the go — available on the App Store and Google Play.</p>
+        <div class="app-links">
+          <button class="btn ghost">App Store</button>
+          <button class="btn ghost">Google Play</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Foodpanda (clone)</h4>
+        <p class="small-muted">This is a demo clone for learning and development purposes.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help centre</a></li>
+          <li><a href="#">Safety</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Demo clone — not the original Foodpanda site</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
+
+
